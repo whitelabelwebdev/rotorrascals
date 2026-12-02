@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Find Your Roof Leak Without Anyone on the Roof | Rotor Rascals Drone Inspections NSW</title>
+<meta name="description" content="Independent drone roof inspections across NSW. Thermal imaging helps find where water is getting in, with no one climbing on your roof and no repairs to sell you.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="icon" type="image/png" href="assets/images/brand/favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --red:#D3222A; --red-dark:#B01A21; --ink:#15181C; --body:#2F353C; --muted:#59616B;
+  --bg:#FFFFFF; --alt:#F5F3EF; --line:#E2DED7; --card:#FFFFFF;
+  --radius:10px; --wrap:1160px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:auto}
+body{font-family:Barlow,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--body);background:var(--bg);font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+[class*="grid"]>*,.indep>*,.prices>*,.area>*,.enquire>*,.acc>*,.safe>*,.proj>*{min-width:0}
+a{color:var(--red-dark)}
+h1,h2,h3{color:var(--ink);line-height:1.15;font-weight:800;letter-spacing:-.01em}
+h1{font-size:clamp(2.1rem,4.6vw,3.5rem)}
+h2{font-size:clamp(1.7rem,3vw,2.4rem)}
+h3{font-size:1.25rem;font-weight:700}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 22px}
+section{padding:72px 0}
+.alt{background:var(--alt)}
+.eyebrow{font-size:.85rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--red-dark);margin-bottom:12px}
+.lead{font-size:1.2rem;color:var(--body);max-width:640px}
+.sec-head{max-width:720px;margin-bottom:40px}
+.sec-head p{margin-top:12px;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--red);color:#fff;font-weight:700;font-size:1.05rem;text-decoration:none;padding:15px 26px;border-radius:8px;border:0;cursor:pointer;font-family:inherit}
+.btn:hover{background:var(--red-dark)}
+.btn-ghost{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.btn-ghost:hover{background:var(--ink);color:#fff}
+.ph{background:#ECE9E3;border:2px dashed #B9B2A7;color:#5A5248;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:600;font-size:.95rem;padding:16px;border-radius:var(--radius)}
+.tag{display:inline-block;background:#FFF3D6;color:#6B4E00;font-weight:600;font-size:.85em;padding:0 6px;border-radius:4px}
+
+/* header */
+.top{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:24px;height:76px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);font-weight:800;font-size:1.2rem}
+.logo img{width:48px;height:48px;border-radius:6px}
+.nav{display:flex;gap:26px;margin-left:auto}
+.nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:1rem}
+.nav a:hover,.nav a[aria-current]{color:var(--red-dark)}
+.top-phone{font-weight:700;color:var(--ink);text-decoration:none;white-space:nowrap}
+.top-phone small{display:block;font-size:.72rem;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.06em;line-height:1}
+.top .btn{padding:11px 18px;font-size:.98rem}
+
+/* hero */
+.hero{padding:56px 0 40px}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.hero h1 span{color:var(--red-dark)}
+.hero .lead{margin:20px 0 30px}
+.hero-cta{display:flex;flex-wrap:wrap;align-items:center;gap:18px}
+.hero-cta .call{font-weight:700;color:var(--ink);text-decoration:none;font-size:1.05rem}
+.hero-photo{position:relative}
+.hero-photo img{width:100%;aspect-ratio:4/3.4;object-fit:cover;border-radius:14px}
+.hero-photo figcaption{margin-top:10px;font-size:.92rem;color:var(--muted)}
+.facts{margin-top:44px;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.facts div{padding:18px 18px 18px 0;font-weight:600;color:var(--ink);font-size:1rem;display:flex;gap:10px;align-items:flex-start}
+.facts div+div{padding-left:18px;border-left:1px solid var(--line)}
+.tick{flex:none;width:22px;height:22px;border-radius:50%;background:var(--red);color:#fff;font-size:.8rem;display:grid;place-items:center;margin-top:2px}
+
+/* independent */
+.indep{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
+.indep-list{display:grid;gap:26px}
+.indep-list div{border-left:4px solid var(--red);padding-left:20px}
+.indep-list p{margin-top:6px}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;counter-reset:s}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+.step b{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--ink);color:#fff;font-size:1.2rem;margin-bottom:16px}
+.step p{margin-top:8px}
+
+/* thermal compare */
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.pair{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.pair-imgs{display:grid;grid-template-columns:1fr 1fr}
+.pair-imgs .ph{aspect-ratio:1/1;border-radius:0;border-width:0 1px 0 0;flex-direction:column;gap:6px}
+.pair-imgs .ph:last-child{border-right:0;background:#2A2230;color:#F2D9A8;border-color:#2A2230}
+.pair-imgs .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;font-weight:700}
+.pair p{padding:18px 20px;font-size:1rem}
+.roofs{margin-top:44px}
+.roofs h3{margin-bottom:16px}
+.roof-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.roof-strip figure img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:8px}
+.roof-strip figcaption{font-size:.88rem;color:var(--muted);margin-top:6px}
+
+/* prices */
+.prices{display:grid;grid-template-columns:1fr 1.1fr;gap:28px;align-items:stretch}
+.price-main{background:var(--ink);color:#E9EAEC;border-radius:14px;padding:36px}
+.price-main h3{color:#fff;font-size:1.4rem}
+.price-main .from{font-size:3rem;font-weight:800;color:#fff;margin:18px 0 6px;line-height:1}
+.price-main .from .tag{font-size:1.6rem;padding:4px 10px}
+.price-main ul{margin:22px 0 28px 20px}
+.price-main li{margin:6px 0}
+.rate-table{background:#fff;border:1px solid var(--line);border-radius:14px;padding:30px}
+.rate-table table{width:100%;border-collapse:collapse;margin-top:12px}
+.rate-table td{padding:14px 0;border-bottom:1px solid var(--line);font-size:1.02rem}
+.rate-table td:last-child{text-align:right;font-weight:700;color:var(--ink);white-space:nowrap}
+.rate-table .note{font-size:.92rem;color:var(--muted);margin-top:16px}
+
+/* testimonials */
+.quotes{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.quote{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:32px;position:relative}
+.quote blockquote{font-size:1.3rem;color:var(--ink);font-weight:500;line-height:1.45}
+.quote blockquote::before{content:"\201C";display:block;font-size:3.6rem;line-height:.6;color:var(--red);font-weight:800;margin-bottom:8px}
+.quote cite{display:block;margin-top:18px;font-style:normal;font-weight:700;color:var(--ink)}
+.quote cite span{font-weight:500;color:var(--muted)}
+
+/* licences */
+.creds{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.cred{border:1px solid var(--line);border-radius:var(--radius);padding:24px;background:#fff}
+.cred .k{font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}
+.cred .v{font-size:1.15rem;font-weight:700;color:var(--ink);margin-top:6px}
+.cred p{font-size:.95rem;margin-top:8px}
+
+/* area */
+.area{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.area img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:14px}
+.area ul{columns:2;margin:20px 0 0 20px}
+.area li{margin:4px 0}
+
+/* faq */
+.faq{display:grid;grid-template-columns:1fr 1fr;gap:0 48px}
+.faq div{padding:22px 0;border-top:1px solid var(--line)}
+.faq h3{font-size:1.12rem}
+.faq p{margin-top:8px}
+
+/* form */
+.enquire{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:start}
+.enq-side .call-box{margin-top:28px;padding:24px;border-radius:var(--radius);background:#fff;border:1px solid var(--line)}
+.enq-side .call-box a{font-size:1.5rem;font-weight:800;color:var(--ink);text-decoration:none}
+form{background:#fff;border:1px solid var(--line);border-radius:14px;padding:32px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+form .full{grid-column:1/-1}
+label{display:block;font-weight:600;color:var(--ink);font-size:.98rem;margin-bottom:6px}
+input,select,textarea{width:100%;font:inherit;font-size:1rem;padding:13px 14px;border:1.5px solid #CFC9BF;border-radius:8px;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:3px solid rgba(211,34,42,.25);border-color:var(--red)}
+textarea{min-height:130px;resize:vertical}
+form .btn{width:100%;padding:17px}
+form .small{font-size:.9rem;color:var(--muted)}
+
+/* footer */
+footer{background:var(--ink);color:#C9CDD2;padding:56px 0 110px;font-size:.98rem}
+.foot{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:40px}
+footer h4{color:#fff;font-size:1rem;margin-bottom:12px}
+footer a{color:#E6E8EA;text-decoration:none}
+footer a:hover{text-decoration:underline}
+footer ul{list-style:none;display:grid;gap:8px}
+.foot-logo{display:flex;align-items:center;gap:12px;color:#fff;font-weight:800;font-size:1.2rem;margin-bottom:12px}
+.foot-logo img{width:44px;height:44px;border-radius:6px}
+.legal{border-top:1px solid #2C3137;margin-top:40px;padding-top:20px;font-size:.88rem;color:#9198A0}
+
+/* mobile call bar */
+.mbar{display:none}
+
+@media (max-width:980px){
+  .nav{display:none}
+  .hero-grid,.indep,.prices,.area,.enquire{grid-template-columns:1fr;gap:32px}
+  .facts{grid-template-columns:1fr 1fr}
+  .facts div:nth-child(3){padding-left:0;border-left:0}
+  .facts div:nth-child(n+3){border-top:1px solid var(--line)}
+  .steps,.creds{grid-template-columns:1fr 1fr}
+  .compare,.quotes{grid-template-columns:1fr}
+  .roof-strip{grid-template-columns:1fr 1fr}
+  .foot{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  body{font-size:17px}
+  section{padding:52px 0}
+  .top .wrap{height:64px;gap:12px}
+  .logo img{width:40px;height:40px}
+  .logo span{display:none}
+  .top .btn{display:none}
+  .top-phone{margin-left:auto;font-size:1.05rem;text-align:right}
+  .hero{padding:32px 0 24px}
+  .hero-cta .btn{width:100%}
+  .facts{grid-template-columns:1fr}
+  .facts div,.facts div+div{padding:14px 0;border-left:0}
+  .facts div+div{border-top:1px solid var(--line)}
+  .steps,.creds,.faq{grid-template-columns:1fr}
+  form{grid-template-columns:1fr;padding:22px}
+  .area ul{columns:1}
+  .foot{grid-template-columns:1fr}
+  .mbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:30;background:#fff;border-top:1px solid var(--line);padding:10px;gap:10px;box-shadow:0 -4px 16px rgba(0,0,0,.06)}
+  .mbar a{display:flex;align-items:center;justify-content:center;gap:8px;padding:13px;border-radius:8px;font-weight:700;text-decoration:none;font-size:1rem}
+  .mbar .m-call{background:var(--ink);color:#fff}
+  .mbar .m-quote{background:var(--red);color:#fff}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="index.html"><img src="assets/images/brand/rotor-rascals-logo.png" alt="Rotor Rascals logo" width="48" height="48"><span>Rotor Rascals</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html" aria-current="page">Roof leaks &amp; inspections</a>
+      <a href="commercial.html">Commercial surveys</a>
+      <a href="https://rotorrascals.com.au/blog">Blog</a>
+      <a href="#enquire">Contact</a>
+    </nav>
+    <a class="top-phone" href="tel:[PHONE]"><small>Call Kris</small>[PHONE]</a>
+    <a class="btn" href="#enquire">Book an inspection</a>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow">Independent drone roof inspections · NSW</p>
+        <h1>Find your roof leak <span>without anyone climbing on your roof.</span></h1>
+        <p class="lead">An independent inspection from the air. We use a drone with a thermal camera to help show where water is getting in, then hand you the photos and a clear report. We don't do repairs, so we have nothing to sell you.</p>
+        <div class="hero-cta">
+          <a class="btn" href="#enquire">Book a roof inspection</a>
+          <a class="call" href="tel:[PHONE]">or call [PHONE]</a>
+        </div>
+      </div>
+      <figure class="hero-photo">
+        <img src="assets/images/site/matrice-30t-on-pad.webp" alt="Rotor Rascals DJI Matrice 30T drone on its landing pad" width="760" height="646" fetchpriority="high">
+        <figcaption>The Matrice 30T carries wide, zoom and thermal cameras, so one flight covers the whole roof.</figcaption>
+      </figure>
+    </div>
+    <div class="facts">
+      <div><span class="tick">✓</span>Licensed pilots</div>
+      <div><span class="tick">✓</span>Operates under a ReOC</div>
+      <div><span class="tick">✓</span>You own every photo and file</div>
+      <div><span class="tick">✓</span>Reply within 2 working days</div>
+    </div>
+  </div>
+</section>
+
+<!-- INDEPENDENT -->
+<section class="alt">
+  <div class="wrap indep">
+    <div>
+      <p class="eyebrow">Why independent matters</p>
+      <h2>We inspect. We don't sell repairs.</h2>
+    </div>
+    <div class="indep-list">
+      <div><h3>No repair quote attached</h3><p>Our job ends at finding and showing you the problem. Take our report to any roofer you like, or use it to check a quote you already have.</p></div>
+      <div><h3>Nobody on your roof</h3><p>The drone does the climbing. No ladders, no cracked tiles from foot traffic, and no one at risk on a wet or steep roof.</p></div>
+      <div><h3>You keep everything</h3><p>The photos, footage and data are yours. We supply the raw files by default and never use them for promotion without your permission.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">How it works</p>
+      <h2>Three steps from "where's that drip coming from?" to answers</h2>
+    </div>
+    <div class="steps">
+      <div class="step"><b>1</b><h3>Tell us what's happening</h3><p>Send the enquiry form or call. Let us know where the water shows up and when. We aim to reply within 2 working days.</p></div>
+      <div class="step"><b>2</b><h3>We fly your roof</h3><p>A licensed pilot inspects the roof from the air with normal and thermal cameras, looking for damage and signs of trapped moisture.</p></div>
+      <div class="step"><b>3</b><h3>You get the report</h3><p>A mission report with the images, location, height, weather and notes, plus the raw photos and footage. <a href="[SAMPLE REPORT LINK]">See a sample report</a>.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- BEFORE / AFTER -->
+<section class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">What the thermal camera sees</p>
+      <h2>The roof looks fine. The thermal image tells a different story.</h2>
+      <p>Wet insulation and trapped water hold heat differently from the dry roof around them, so they show up on a thermal image even when the surface looks normal.</p>
+    </div>
+    <div class="compare">
+      <div class="pair">
+        <div class="pair-imgs">
+          <div class="ph"><span class="lbl">Normal photo</span>[ROOF PHOTO 1]</div>
+          <div class="ph"><span class="lbl">Thermal image</span>[THERMAL IMAGE 1]</div>
+        </div>
+        <p>[CAPTION 1: suburb, roof type, what the thermal image showed]</p>
+      </div>
+      <div class="pair">
+        <div class="pair-imgs">
+          <div class="ph"><span class="lbl">Normal photo</span>[ROOF PHOTO 2]</div>
+          <div class="ph"><span class="lbl">Thermal image</span>[THERMAL IMAGE 2]</div>
+        </div>
+        <p>[CAPTION 2: suburb, roof type, what the thermal image showed]</p>
+      </div>
+    </div>
+    <div class="roofs">
+      <h3>Recent roof inspections</h3>
+      <div class="roof-strip">
+        <figure><img src="assets/images/site/roof-tiled-top-down.webp" alt="Top-down drone photo of a tiled house roof with whirlybird vents" width="400" height="400" loading="lazy"><figcaption>Whole roof, top down</figcaption></figure>
+        <figure><img src="assets/images/site/roof-tiles-antenna-closeup.webp" alt="Close drone view of roof tiles, ridge capping, vent and antenna" width="400" height="400" loading="lazy"><figcaption>Ridge capping and vents up close</figcaption></figure>
+        <figure><img src="assets/images/site/roof-edge-gutter.webp" alt="Drone view of a roof edge and gutter line" width="400" height="400" loading="lazy"><figcaption>Gutters and roof edges</figcaption></figure>
+        <figure><img src="assets/images/site/flat-roof-rear-closeup.webp" alt="Close drone photo of a flat membrane roof and pipe penetration" width="400" height="400" loading="lazy" style="object-position:center 70%"><figcaption>Flat roof penetrations</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICES -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Price guide</p>
+      <h2>Clear pricing before we fly</h2>
+    </div>
+    <div class="prices">
+      <div class="price-main">
+        <h3>Roof leak inspection</h3>
+        <p>Typical single house, visual and thermal</p>
+        <div class="from">from <span class="tag">[PRICE FROM]</span></div>
+        <ul>
+          <li>Drone flight over the whole roof</li>
+          <li>Normal and thermal images</li>
+          <li>Mission report and raw files</li>
+          <li>[ANY OTHER INCLUSIONS]</li>
+        </ul>
+        <a class="btn" href="#enquire">Get a quote for your roof</a>
+      </div>
+      <div class="rate-table">
+        <h3>Current introductory rates</h3>
+        <table>
+          <tr><td>Roof or structure visual survey</td><td>$300 / hr</td></tr>
+          <tr><td>Thermal survey or inspection</td><td>$400 / hr</td></tr>
+          <tr><td>3D modelling</td><td>$300 / hr</td></tr>
+          <tr><td>Office processing</td><td>approx. $65 / hr</td></tr>
+        </table>
+        <p class="note">Travel over 50 km is charged at a business rate. Edited footage costs extra; raw files are included. Larger jobs can be quoted at a fixed price. [CONFIRM GST]</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">What customers say</p>
+      <h2>Explained in plain English</h2>
+    </div>
+    <div class="quotes">
+      <figure class="quote">
+        <blockquote>Kris was ace, talked me through the process and options. Explained what we were seeing through the drone… <span class="tag">[CONFIRM FULL QUOTE]</span></blockquote>
+        <cite>Brendan <span>· Private customer</span></cite>
+      </figure>
+      <figure class="quote">
+        <blockquote>Good for understanding each other, thank you for helping.</blockquote>
+        <cite>Wen Y <span>· Private customer</span></cite>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- LICENCES -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Licences and insurance</p>
+      <h2>Flown legally, safely and on the record</h2>
+    </div>
+    <div class="creds">
+      <div class="cred"><div class="k">Operator certificate</div><div class="v">ReOC holder</div><p>ReOC number: <span class="tag">[ReOC NUMBER]</span></p></div>
+      <div class="cred"><div class="k">Pilot</div><div class="v">Licensed remote pilot</div><p>RePL number: <span class="tag">[RePL NUMBER]</span></p></div>
+      <div class="cred"><div class="k">Insurance</div><div class="v"><span class="tag">[PUBLIC LIABILITY $ AMOUNT]</span></div><p>Insurer: <span class="tag">[INSURER]</span></p></div>
+      <div class="cred"><div class="k">Your data</div><div class="v">Secure by default</div><p>Encrypted files and passworded downloads. Chain of custody forms on request.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICE AREA -->
+<section class="alt">
+  <div class="wrap area">
+    <div>
+      <p class="eyebrow">Service area</p>
+      <h2>Across NSW and beyond</h2>
+      <p class="lead" style="margin-top:14px">Based in <span class="tag">[BASE SUBURB]</span> and happy to travel. Trips over 50 km are charged at a business travel rate.</p>
+      <ul>
+        <li>[SUBURB / REGION]</li><li>[SUBURB / REGION]</li><li>[SUBURB / REGION]</li>
+        <li>[SUBURB / REGION]</li><li>[SUBURB / REGION]</li><li>[SUBURB / REGION]</li>
+      </ul>
+    </div>
+    <img src="assets/images/site/aerial-suburban-street.webp" alt="Drone view over a residential street in NSW" width="760" height="475" loading="lazy">
+  </div>
+</section>
+
+<!-- FAQ -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">FAQ</p>
+      <h2>Questions homeowners ask</h2>
+    </div>
+    <div class="faq">
+      <div><h3>Do you fix roofs?</h3><p>No. We only inspect, which is why you can trust what we find. You get the evidence to take to any roofer.</p></div>
+      <div><h3>Does anyone need to go up on the roof?</h3><p>No. The drone captures everything from the air, so there's no ladder work and no foot traffic on your tiles or sheeting.</p></div>
+      <div><h3>Will thermal imaging always find the leak?</h3><p>[ANSWER: when thermal works best, e.g. timing after rain or time of day, and any limits]</p></div>
+      <div><h3>What do I get after the inspection?</h3><p>A mission report covering the flight details, weather and notes, plus your photos and footage. Raw files are included; edited video is extra.</p></div>
+      <div><h3>Who owns the photos?</h3><p>You do. We only use your images for promotion if you give us permission, and you can say no.</p></div>
+      <div><h3>How quickly can you come out?</h3><p>We aim to reply to every enquiry within 2 working days. [TYPICAL BOOKING LEAD TIME]</p></div>
+      <div><h3>Is the drone flight legal over my house?</h3><p>We fly under our ReOC conditions with licensed pilots. [NOTE ON NEIGHBOURS, AIRSPACE OR APPROVALS]</p></div>
+      <div><h3>How much does it cost?</h3><p>Most house roofs start from [PRICE FROM]. See the price guide above for hourly rates, or ask for a fixed quote.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ENQUIRY -->
+<section class="alt" id="enquire">
+  <div class="wrap enquire">
+    <div class="enq-side">
+      <p class="eyebrow">Book an inspection</p>
+      <h2>Tell us about your leak</h2>
+      <p class="lead" style="margin-top:14px">A few details help us plan the flight. We aim to get back to every enquiry within 2 working days.</p>
+      <div class="call-box">
+        <p>Prefer to talk?</p>
+        <a href="tel:[PHONE]">[PHONE]</a>
+        <p style="margin-top:6px"><a href="mailto:[EMAIL]" style="font-size:1rem;font-weight:600;color:var(--red-dark)">[EMAIL]</a></p>
+      </div>
+    </div>
+    <form action="[FORM ENDPOINT]" method="post">
+      <div><label for="n">Your name</label><input id="n" name="name" autocomplete="name" required></div>
+      <div><label for="p">Phone</label><input id="p" name="phone" type="tel" autocomplete="tel" required></div>
+      <div><label for="e">Email</label><input id="e" name="email" type="email" autocomplete="email" required></div>
+      <div><label for="s">Suburb</label><input id="s" name="suburb" autocomplete="address-level2"></div>
+      <div class="full"><label for="t">Roof type</label>
+        <select id="t" name="roof"><option>Tiles</option><option>Metal / Colorbond</option><option>Flat or membrane</option><option>Not sure</option></select></div>
+      <div class="full"><label for="m">What's happening?</label><textarea id="m" name="message" placeholder="Where does the water show up? Only after heavy rain? How long has it been going on?"></textarea></div>
+      <div class="full"><button class="btn" type="submit">Request my inspection</button></div>
+      <p class="full small">No obligation. We'll only use your details to reply to this enquiry.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <div class="foot-logo"><img src="assets/images/brand/rotor-rascals-logo.png" alt="" width="44" height="44" loading="lazy">Rotor Rascals</div>
+        <p>Dependable service, clear results. Drone inspections, thermal surveys and mapping across NSW.</p>
+        <p style="margin-top:12px"><a href="tel:[PHONE]">[PHONE]</a><br><a href="mailto:[EMAIL]">[EMAIL]</a></p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="index.html">Roof leak detection</a></li>
+          <li><a href="index.html">Independent roof inspections</a></li>
+          <li><a href="commercial.html">Stockpile and volume surveys</a></li>
+          <li><a href="commercial.html">Site and progress mapping</a></li>
+          <li><a href="commercial.html">Thermal inspections</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>From the blog</h4>
+        <ul>
+          <li><a href="https://rotorrascals.com.au/blog/drone-roof-inspection-for-safer-property-decisions">Drone roof inspection for safer property decisions</a></li>
+          <li><a href="https://rotorrascals.com.au/blog/thermal-surveys-for-safer-site-decisions">Thermal surveys for safer site decisions</a></li>
+          <li><a href="https://rotorrascals.com.au/blog">All posts</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">© 2026 Rotor Rascals · ABN [ABN] · ReOC [ReOC NUMBER]</div>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="m-call" href="tel:[PHONE]">Call [PHONE]</a>
+  <a class="m-quote" href="#enquire">Book inspection</a>
+</div>
+</body>
+</html>

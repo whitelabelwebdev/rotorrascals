@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drone Stockpile, Site &amp; Thermal Surveys for Builders and Quarries | Rotor Rascals NSW</title>
+<meta name="description" content="RTK drone surveys for builders, developers, mining and quarry sites across NSW: stockpile volumes, site and progress mapping, and thermal inspections. ReOC operator.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="icon" type="image/png" href="assets/images/brand/favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --red:#D3222A; --red-dark:#B01A21; --ink:#15181C; --body:#2F353C; --muted:#59616B;
+  --bg:#FFFFFF; --alt:#F2F4F5; --line:#DFE3E6; --radius:10px; --wrap:1160px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Barlow,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--body);background:var(--bg);font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+[class*="grid"]>*,.indep>*,.prices>*,.area>*,.enquire>*,.acc>*,.safe>*,.proj>*{min-width:0}
+a{color:var(--red-dark)}
+h1,h2,h3{color:var(--ink);line-height:1.15;font-weight:800;letter-spacing:-.01em}
+h1{font-size:clamp(2.1rem,4.4vw,3.3rem)}
+h2{font-size:clamp(1.7rem,3vw,2.3rem)}
+h3{font-size:1.25rem;font-weight:700}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 22px}
+section{padding:72px 0}
+.alt{background:var(--alt)}
+.eyebrow{font-size:.85rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--red-dark);margin-bottom:12px}
+.lead{font-size:1.2rem;max-width:620px}
+.sec-head{max-width:720px;margin-bottom:40px}
+.sec-head p{margin-top:12px;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--red);color:#fff;font-weight:700;font-size:1.05rem;text-decoration:none;padding:15px 26px;border-radius:8px;border:0;cursor:pointer;font-family:inherit}
+.btn:hover{background:var(--red-dark)}
+.tag{display:inline-block;background:#FFF3D6;color:#6B4E00;font-weight:600;font-size:.85em;padding:0 6px;border-radius:4px}
+
+/* header */
+.top{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:24px;height:76px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);font-weight:800;font-size:1.2rem}
+.logo img{width:48px;height:48px;border-radius:6px}
+.nav{display:flex;gap:26px;margin-left:auto}
+.nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:1rem}
+.nav a:hover,.nav a[aria-current]{color:var(--red-dark)}
+.top-phone{font-weight:700;color:var(--ink);text-decoration:none;white-space:nowrap}
+.top-phone small{display:block;font-size:.72rem;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.06em;line-height:1}
+.top .btn{padding:11px 18px;font-size:.98rem}
+
+/* hero: text left, map image bleeding right */
+.hero{padding:0;border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;min-height:540px}
+.hero-text{padding:64px 48px 56px max(22px,calc((100vw - var(--wrap))/2 + 22px))}
+.hero-text .lead{margin:20px 0 30px}
+.hero-img{position:relative;background:#E9ECEE;overflow:hidden}
+.hero-img img{width:100%;height:100%;object-fit:cover}
+.hero-img .chip{position:absolute;left:20px;bottom:20px;background:#fff;color:var(--ink);font-weight:700;font-size:.92rem;padding:8px 14px;border-radius:6px;box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.hero-who{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.hero-who span{border:1.5px solid var(--line);border-radius:999px;padding:6px 14px;font-weight:600;font-size:.95rem;color:var(--ink)}
+
+/* spec band */
+.spec{background:var(--ink);color:#D5D9DD;padding:0}
+.spec .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.spec div{padding:24px 20px 24px 0}
+.spec div+div{padding-left:20px;border-left:1px solid #2E3439}
+.spec b{display:block;color:#fff;font-size:1.1rem}
+.spec span{font-size:.95rem}
+
+/* services */
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.svc article{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;display:flex;flex-direction:column}
+.svc img{width:100%;aspect-ratio:16/10;object-fit:cover;border-bottom:1px solid var(--line)}
+.svc .in{padding:26px;display:flex;flex-direction:column;flex:1}
+.svc p{margin-top:8px}
+.svc h4{font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:20px 0 8px}
+.svc ul{margin-left:20px}
+.svc li{margin:3px 0}
+.svc .more{margin-top:auto;padding-top:20px;font-weight:700;font-size:.98rem}
+
+/* accuracy */
+.acc{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.acc table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.acc th,.acc td{text-align:left;padding:15px 20px;border-bottom:1px solid var(--line);font-size:1rem;vertical-align:top}
+.acc th{width:42%;color:var(--muted);font-weight:600;background:#FAFBFB}
+.acc td{color:var(--ink);font-weight:600}
+.acc tr:last-child th,.acc tr:last-child td{border-bottom:0}
+.acc .lead{margin-top:14px}
+.acc .list{margin:20px 0 0 20px}
+
+/* work gallery */
+.work{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.work figure{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.work img{width:100%;height:260px;object-fit:cover}
+.work .w3{grid-column:span 3}.work .w2{grid-column:span 2}
+.work .w3 img{height:320px}
+.work figcaption{padding:14px 16px;font-size:.95rem}
+.work figcaption b{display:block;color:var(--ink)}
+.work .map img{object-fit:contain;background:#fff;padding:10px}
+.work .dark img{background:#000}
+
+/* safety */
+.safe{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.safe-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:32px}
+.safe-card dl{display:grid;grid-template-columns:auto 1fr;gap:12px 20px;margin-top:18px}
+.safe-card dt{font-weight:600;color:var(--muted)}
+.safe-card dd{font-weight:700;color:var(--ink)}
+.safe-card ul{margin:16px 0 0 20px}
+.safe-card li{margin:5px 0}
+
+/* rates */
+.rates{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.rate{border:1px solid var(--line);border-radius:var(--radius);padding:22px;background:#fff}
+.rate .p{font-size:1.9rem;font-weight:800;color:var(--ink);line-height:1.1;margin-top:8px}
+.rate .p small{font-size:1rem;font-weight:600;color:var(--muted)}
+.rates-note{margin-top:18px;color:var(--muted);font-size:.98rem}
+
+/* form */
+.proj{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
+.proj .side ol{margin:22px 0 0 20px}
+.proj .side li{margin:8px 0}
+.proj .call-box{margin-top:28px;padding:24px;border-radius:var(--radius);background:#fff;border:1px solid var(--line)}
+.proj .call-box a{font-size:1.5rem;font-weight:800;color:var(--ink);text-decoration:none}
+form{background:#fff;border:1px solid var(--line);border-radius:14px;padding:32px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+form .full{grid-column:1/-1}
+label,legend{display:block;font-weight:600;color:var(--ink);font-size:.98rem;margin-bottom:6px}
+fieldset{border:0}
+.checks{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.checks label{display:flex;gap:10px;align-items:center;font-weight:500;border:1.5px solid #CDD3D8;border-radius:8px;padding:11px 12px;margin:0;cursor:pointer}
+.checks input{width:18px;height:18px;accent-color:var(--red)}
+input,select,textarea{width:100%;font:inherit;font-size:1rem;padding:13px 14px;border:1.5px solid #CDD3D8;border-radius:8px;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:3px solid rgba(211,34,42,.25);border-color:var(--red)}
+textarea{min-height:130px;resize:vertical}
+form .btn{width:100%;padding:17px}
+form .small{font-size:.9rem;color:var(--muted)}
+
+/* blog */
+.posts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.posts a{display:block;border:1px solid var(--line);border-radius:var(--radius);padding:22px;text-decoration:none;color:var(--ink);font-weight:700;background:#fff}
+.posts a span{display:block;font-weight:500;color:var(--muted);font-size:.95rem;margin-top:6px}
+.posts a:hover{border-color:var(--red)}
+
+/* footer */
+footer{background:var(--ink);color:#C9CDD2;padding:56px 0 110px;font-size:.98rem}
+.foot{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:40px}
+footer h4{color:#fff;font-size:1rem;margin-bottom:12px}
+footer a{color:#E6E8EA;text-decoration:none}
+footer a:hover{text-decoration:underline}
+footer ul{list-style:none;display:grid;gap:8px}
+.foot-logo{display:flex;align-items:center;gap:12px;color:#fff;font-weight:800;font-size:1.2rem;margin-bottom:12px}
+.foot-logo img{width:44px;height:44px;border-radius:6px}
+.legal{border-top:1px solid #2C3137;margin-top:40px;padding-top:20px;font-size:.88rem;color:#9198A0}
+.mbar{display:none}
+
+@media (max-width:980px){
+  .nav{display:none}
+  .hero-grid{grid-template-columns:1fr;min-height:0}
+  .hero-text{padding:44px 22px 36px}
+  .hero-img{height:320px}
+  .spec .wrap{grid-template-columns:1fr 1fr}
+  .spec div:nth-child(3){padding-left:0;border-left:0}
+  .spec div:nth-child(n+3){border-top:1px solid #2E3439}
+  .svc,.posts{grid-template-columns:1fr 1fr}
+  .acc,.safe,.proj{grid-template-columns:1fr;gap:32px}
+  .rates{grid-template-columns:1fr 1fr}
+  .work{grid-template-columns:1fr 1fr}
+  .work .w3,.work .w2{grid-column:span 1}
+  .work img,.work .w3 img{height:220px}
+  .foot{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  body{font-size:17px}
+  section{padding:52px 0}
+  .top .wrap{height:64px;gap:12px}
+  .logo img{width:40px;height:40px}
+  .logo span{display:none}
+  .top .btn{display:none}
+  .top-phone{margin-left:auto;font-size:1.05rem;text-align:right}
+  .hero-text{padding:32px 22px 28px}
+  .hero-text .btn{width:100%}
+  .hero-img{height:240px}
+  .spec .wrap{grid-template-columns:1fr}
+  .spec div,.spec div+div{padding:16px 0;border-left:0}
+  .spec div+div{border-top:1px solid #2E3439}
+  .svc,.posts,.rates,.work{grid-template-columns:1fr}
+  .acc th,.acc td{display:block;width:100%;padding:10px 16px}
+  .acc th{border-bottom:0;padding-bottom:0;background:#fff}
+  form{grid-template-columns:1fr;padding:22px}
+  .checks{grid-template-columns:1fr}
+  .foot{grid-template-columns:1fr}
+  .mbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:30;background:#fff;border-top:1px solid var(--line);padding:10px;gap:10px;box-shadow:0 -4px 16px rgba(0,0,0,.06)}
+  .mbar a{display:flex;align-items:center;justify-content:center;padding:13px;border-radius:8px;font-weight:700;text-decoration:none;font-size:1rem}
+  .mbar .m-call{background:var(--ink);color:#fff}
+  .mbar .m-quote{background:var(--red);color:#fff}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="index.html"><img src="assets/images/brand/rotor-rascals-logo.png" alt="Rotor Rascals logo" width="48" height="48"><span>Rotor Rascals</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html">Roof leaks &amp; inspections</a>
+      <a href="commercial.html" aria-current="page">Commercial surveys</a>
+      <a href="https://rotorrascals.com.au/blog">Blog</a>
+      <a href="#project">Contact</a>
+    </nav>
+    <a class="top-phone" href="tel:[PHONE]"><small>Call Kris</small>[PHONE]</a>
+    <a class="btn" href="#project">Discuss a project</a>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-grid">
+    <div class="hero-text">
+      <p class="eyebrow">Commercial drone surveys · NSW</p>
+      <h1>Measure your site from the air, without anyone on the stockpile.</h1>
+      <p class="lead">Stockpile volumes, site and progress mapping, and thermal inspections. Flown on a Matrice 30T with RTK positioning, under our own ReOC.</p>
+      <a class="btn" href="#project">Tell me about your project</a>
+      <div class="hero-who">
+        <span>Builders</span><span>Developers</span><span>Mining &amp; quarries</span><span>Infrastructure</span>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img src="assets/images/stock/construction-site-crane-unsplash.webp" alt="Aerial view of a building site with a tower crane" width="1120" height="620" fetchpriority="high">
+    </div>
+  </div>
+</section>
+
+<section class="spec">
+  <div class="wrap">
+    <div><b>RTK network</b><span>For high-accuracy surveys</span></div>
+    <div><b>Matrice 30T</b><span>Wide, 200x zoom and thermal</span></div>
+    <div><b>One-off or recurring</b><span>Track progress over time</span></div>
+    <div><b>Your data</b><span>Raw files included, you own them</span></div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">What we deliver</p>
+      <h2>Three surveys, built around the decisions you need to make</h2>
+    </div>
+    <div class="svc">
+      <article>
+        <img src="assets/images/stock/quarry-aerial-unsplash.webp" alt="Top-down aerial view of an open-cut quarry" width="600" height="375" loading="lazy">
+        <div class="in">
+          <h3>Stockpile &amp; volumetric surveys</h3>
+          <p>Measure stockpiles and cut-and-fill from the air, without anyone walking on unstable material.</p>
+          <h4>You receive</h4>
+          <ul><li>Volume report per stockpile <span class="tag">[CONFIRM]</span></li><li>Elevation model and orthomosaic</li><li>[FILE FORMATS]</li></ul>
+          <a class="more" href="https://rotorrascals.com.au/blog/drone-mapping-services-for-safer-site-decisions">Read: drone mapping for safer site decisions →</a>
+        </div>
+      </article>
+      <article>
+        <img src="assets/images/site/orthomosaic-park.webp" alt="Orthomosaic map of a parkland site made from Rotor Rascals drone imagery" width="600" height="375" loading="lazy" style="object-fit:contain;background:#fff;padding:8px">
+        <div class="in">
+          <h3>Site &amp; progress surveys</h3>
+          <p>A full overview of the site, flown once or on a schedule so you can compare progress flight to flight.</p>
+          <h4>You receive</h4>
+          <ul><li>Photomosaic maps and 3D models</li><li>Aerial photos and video</li><li>[PROGRESS REPORT FORMAT]</li></ul>
+          <a class="more" href="https://rotorrascals.com.au/blog/drone-inspections-for-safer-site-decisions">Read: drone inspections for safer site decisions →</a>
+        </div>
+      </article>
+      <article>
+        <div style="aspect-ratio:16/10;background:#2A2230;color:#F2D9A8;display:flex;align-items:center;justify-content:center;font-weight:700;border-bottom:1px solid var(--line)">[THERMAL IMAGE: commercial site]</div>
+        <div class="in">
+          <h3>Thermal inspections</h3>
+          <p>Spot abnormal heat from electrical faults, roof leaks or post-fire hotspots, from a safe distance.</p>
+          <h4>You receive</h4>
+          <ul><li>Thermal and visual images</li><li>Mission report with location and conditions</li><li>[THERMAL DATA FORMAT]</li></ul>
+          <a class="more" href="https://rotorrascals.com.au/blog/thermal-surveys-for-safer-site-decisions">Read: thermal surveys for safer site decisions →</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ACCURACY -->
+<section class="alt">
+  <div class="wrap acc">
+    <div>
+      <p class="eyebrow">Accuracy</p>
+      <h2>How accurate is it?</h2>
+      <p class="lead">RTK corrects the drone's position in real time, so every image is tied to precise coordinates. That's what makes measurements and volumes from the map dependable.</p>
+      <ul class="list">
+        <li>Georeferenced, textured and meshed outputs</li>
+        <li>Filtered point data supplied with the raw files</li>
+        <li>Mission report with height, wind, GPS and weather</li>
+      </ul>
+      <img src="assets/images/stock/construction-site-top-down-unsplash.webp" alt="Top-down drone view of a construction site with a loader and materials" loading="lazy" style="margin-top:28px;border-radius:10px;width:100%;aspect-ratio:16/9;object-fit:cover">
+    </div>
+    <table>
+      <tr><th>Positioning</th><td>RTK network</td></tr>
+      <tr><th>Horizontal accuracy</th><td><span class="tag">[± X cm]</span></td></tr>
+      <tr><th>Vertical accuracy</th><td><span class="tag">[± X cm]</span></td></tr>
+      <tr><th>Ground control / checkpoints</th><td><span class="tag">[YES / NO, DETAILS]</span></td></tr>
+      <tr><th>Outputs</th><td>Orthomosaic, elevation model, 3D model, photomosaic map</td></tr>
+      <tr><th>File formats</th><td><span class="tag">[e.g. GeoTIFF, LAS, OBJ, PDF]</span></td></tr>
+      <tr><th>Turnaround</th><td><span class="tag">[TYPICAL TURNAROUND]</span></td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- PAST WORK -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Examples of past work</p>
+      <h2>Real outputs from real flights</h2>
+    </div>
+    <div class="work">
+      <figure class="w3 map"><img src="assets/images/site/3d-model-park.webp" alt="Textured 3D model of a parkland site" loading="lazy"><figcaption><b>Textured 3D model</b>[PROJECT, LOCATION]</figcaption></figure>
+      <figure class="w3 map"><img src="assets/images/site/elevation-model-colour.webp" alt="Colour-coded elevation model of the same site" loading="lazy"><figcaption><b>Elevation model</b>Same site, height shown by colour</figcaption></figure>
+      <figure class="w2"><img src="assets/images/site/aerial-athletics-track.webp" alt="Oblique aerial photo of an athletics track and surrounding bushland" loading="lazy"><figcaption><b>Site overview</b>[PROJECT, LOCATION]</figcaption></figure>
+      <figure class="w2"><img src="assets/images/site/power-pole-inspection.webp" alt="Drone view of a power pole and conductors beside a road" loading="lazy"><figcaption><b>Pole and powerline check</b>[PROJECT, LOCATION]</figcaption></figure>
+      <figure class="w2"><img src="assets/images/site/flat-roof-rear-building-2.webp" alt="Drone photo of a commercial flat membrane roof" loading="lazy"><figcaption><b>Commercial roof survey</b>[PROJECT, LOCATION]</figcaption></figure>
+    </div>
+    <p style="margin-top:20px"><a href="[SAMPLE REPORT LINK]">Download a sample mission report (PDF)</a></p>
+  </div>
+</section>
+
+<!-- APPROVALS & SAFETY -->
+<section class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Approvals and safety</p>
+      <h2>Ready for your site induction</h2>
+      <p>Everything your safety team will ask for, in one place.</p>
+    </div>
+    <div class="safe">
+      <div class="safe-card">
+        <h3>Paperwork</h3>
+        <dl>
+          <dt>ReOC</dt><dd><span class="tag">[ReOC NUMBER]</span></dd>
+          <dt>Pilot licence</dt><dd>Licensed pilot · <span class="tag">[RePL NUMBER]</span></dd>
+          <dt>Public liability</dt><dd><span class="tag">[$ AMOUNT, INSURER]</span></dd>
+          <dt>Inductions</dt><dd><span class="tag">[WHITE CARD / SITE INDUCTIONS HELD]</span></dd>
+          <dt>SWMS / JSA</dt><dd><span class="tag">[PROVIDED ON REQUEST?]</span></dd>
+        </dl>
+      </div>
+      <div class="safe-card">
+        <h3>Experience on tough sites</h3>
+        <ul>
+          <li>High-rise work and electrical infrastructure</li>
+          <li>Unstable structures and terrain</li>
+          <li>Fires, hazmat, floods and weather events</li>
+          <li>Off-grid operation with a portable power station</li>
+          <li>Extended line of sight, night flights and restricted areas, subject to approvals</li>
+          <li>Encrypted files and chain of custody forms when evidence matters</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RATES -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Rates</p>
+      <h2>Straightforward hourly rates, or a fixed quote</h2>
+    </div>
+    <div class="rates">
+      <div class="rate"><h3>Mapping</h3><div class="p">$250<small> / hr</small></div></div>
+      <div class="rate"><h3>3D modelling</h3><div class="p">$300<small> / hr</small></div></div>
+      <div class="rate"><h3>Thermal survey</h3><div class="p">$400<small> / hr</small></div></div>
+      <div class="rate"><h3>Office processing</h3><div class="p">~$65<small> / hr</small></div></div>
+    </div>
+    <p class="rates-note">Introductory rates. Large projects can be quoted at a fixed price. Travel over 50 km is charged at a business rate; accommodation and meals may apply on multi-day jobs. [CONFIRM GST]</p>
+  </div>
+</section>
+
+<!-- PROJECT FORM -->
+<section class="alt" id="project">
+  <div class="wrap proj">
+    <div class="side">
+      <p class="eyebrow">Start here</p>
+      <h2>Tell me about your project</h2>
+      <p class="lead" style="margin-top:14px">Share the basics and I'll come back with an approach and a price. We aim to reply within 2 working days.</p>
+      <ol>
+        <li>You send the site and what you need measured</li>
+        <li>We confirm approvals, inductions and a flight plan</li>
+        <li>We fly, process and deliver your data</li>
+      </ol>
+      <div class="call-box">
+        <p>Need to talk it through?</p>
+        <a href="tel:[PHONE]">[PHONE]</a>
+        <p style="margin-top:6px"><a href="mailto:[EMAIL]" style="font-size:1rem;font-weight:600;color:var(--red-dark)">[EMAIL]</a></p>
+      </div>
+    </div>
+    <form action="[FORM ENDPOINT]" method="post">
+      <div><label for="n">Your name</label><input id="n" name="name" autocomplete="name" required></div>
+      <div><label for="c">Company</label><input id="c" name="company" autocomplete="organization"></div>
+      <div><label for="e">Email</label><input id="e" name="email" type="email" autocomplete="email" required></div>
+      <div><label for="p">Phone</label><input id="p" name="phone" type="tel" autocomplete="tel"></div>
+      <div class="full"><label for="l">Site location</label><input id="l" name="site" placeholder="Suburb, town or site name"></div>
+      <fieldset class="full">
+        <legend>What do you need?</legend>
+        <div class="checks">
+          <label><input type="checkbox" name="need" value="stockpile">Stockpile / volume survey</label>
+          <label><input type="checkbox" name="need" value="site">Site or progress survey</label>
+          <label><input type="checkbox" name="need" value="thermal">Thermal inspection</label>
+          <label><input type="checkbox" name="need" value="other">Something else</label>
+        </div>
+      </fieldset>
+      <div><label for="f">How often?</label><select id="f" name="frequency"><option>One-off</option><option>Weekly</option><option>Monthly</option><option>Not sure yet</option></select></div>
+      <div><label for="w">When?</label><select id="w" name="timing"><option>As soon as possible</option><option>Within a month</option><option>Planning ahead</option></select></div>
+      <div class="full"><label for="m">Project details</label><textarea id="m" name="message" placeholder="Site size, access, induction requirements, what decisions the data will support"></textarea></div>
+      <div class="full"><button class="btn" type="submit">Send project details</button></div>
+      <p class="full small">No obligation. Your details are only used to respond to this enquiry.</p>
+    </form>
+  </div>
+</section>
+
+<!-- BLOG -->
+<section>
+  <div class="wrap">
+    <div class="sec-head"><p class="eyebrow">Further reading</p><h2>From the blog</h2></div>
+    <div class="posts">
+      <a href="https://rotorrascals.com.au/blog/drone-mapping-services-for-safer-site-decisions">Drone mapping services for safer site decisions<span>Site overviews and measurements without manual surveying</span></a>
+      <a href="https://rotorrascals.com.au/blog/thermal-surveys-for-safer-site-decisions">Thermal surveys for safer site decisions<span>Electrical faults, roof leaks and post-fire hotspots</span></a>
+      <a href="https://rotorrascals.com.au/blog/drone-powerline-inspection-without-the-risk">Drone powerline inspection without the risk<span>Poles, conductors and vegetation along corridors</span></a>
+      <a href="https://rotorrascals.com.au/blog/drone-inspections-for-safer-site-decisions">Drone inspections for safer site decisions<span>Visual evidence for hazards on site</span></a>
+      <a href="https://rotorrascals.com.au/blog/drone-videography-services-for-safer-site-decisions">Drone videography for safer site decisions<span>Damaged structures, access routes and stockpiles</span></a>
+      <a href="https://rotorrascals.com.au/blog/aerial-photography-services-for-safer-site-decisions">Aerial photography for safer site decisions<span>Storm damage, stockpiles and flood boundaries</span></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <div class="foot-logo"><img src="assets/images/brand/rotor-rascals-logo.png" alt="" width="44" height="44" loading="lazy">Rotor Rascals</div>
+        <p>Dependable service, clear results. Drone inspections, thermal surveys and mapping across NSW.</p>
+        <p style="margin-top:12px"><a href="tel:[PHONE]">[PHONE]</a><br><a href="mailto:[EMAIL]">[EMAIL]</a></p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="index.html">Roof leak detection</a></li>
+          <li><a href="index.html">Independent roof inspections</a></li>
+          <li><a href="commercial.html">Stockpile and volume surveys</a></li>
+          <li><a href="commercial.html">Site and progress mapping</a></li>
+          <li><a href="commercial.html">Thermal inspections</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="https://rotorrascals.com.au/blog">Blog</a></li>
+          <li><a href="#project">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">© 2026 Rotor Rascals · ABN [ABN] · ReOC [ReOC NUMBER]</div>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="m-call" href="tel:[PHONE]">Call [PHONE]</a>
+  <a class="m-quote" href="#project">Discuss a project</a>
+</div>
+</body>
+</html>
