@@ -453,3 +453,52 @@ section,footer{overflow-x:clip}
 footer{padding-bottom:28px}
 .legal{margin-top:40px;padding-top:20px}
 @media (max-width:640px){footer{padding-bottom:96px}}
+
+/* ---------- mobile fixes ---------- */
+.car-nav{display:flex;gap:10px}
+.burger{display:none;width:46px;height:46px;border-radius:12px;border:0;background:rgba(255,255,255,.16);cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:5px;flex:none}
+.burger span{width:22px;height:2px;background:#fff;border-radius:2px;transition:transform .3s,opacity .3s}
+.top.solid .burger,.top.open .burger{background:#FDECED}
+.top.solid .burger span,.top.open .burger span{background:var(--red)}
+.top.open .burger span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.top.open .burger span:nth-child(2){opacity:0}
+.top.open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.nav .m-only{display:none}
+@media (max-width:1000px){
+  .burger{display:flex}
+  .top .btn{display:none}
+  .top.open{background:#fff;box-shadow:0 20px 40px -20px rgba(0,0,0,.35)}
+  .top.open .logo,.top.open .top-phone{color:var(--ink)}
+  .top.open .top-phone .ic{background:#FDECED;color:var(--red)}
+  .top.open .topbar{display:none}
+  .top .main{flex-wrap:wrap}
+  .nav{display:flex;order:5;flex-direction:column;gap:0;width:100%;margin:0;max-height:0;overflow:hidden;transition:max-height .4s var(--ease)}
+  .top.open .nav{max-height:520px;padding:10px 0 16px}
+  .nav a{color:var(--ink);font-size:1.05rem;padding:14px 4px;border-bottom:1px solid var(--line)}
+  .nav a::after{display:none}
+  .nav a[aria-current]{color:var(--red-d)}
+  .nav .m-only{display:flex}
+  .nav a.btn{display:flex;color:#fff;border:0;margin-top:14px;padding:16px}
+}
+@media (max-width:640px){
+  .hero{height:720px;min-height:720px}
+  .hero-copy,.hero-copy.static{position:absolute;inset:0;padding:96px 0 170px;align-items:center}
+  .hero h1,.h-hero{font-size:2.05rem}
+  .hero .lead{font-size:1rem;margin:16px 0 24px}
+  .hero .eyebrow{font-size:.72rem;margin-bottom:12px}
+  .hero-cta{gap:10px}.hero-cta .btn{padding:14px 20px}
+  .hero-ui{bottom:86px}
+  .slide::after{background:linear-gradient(0deg,rgba(10,12,16,.85),rgba(10,12,16,.62))}
+  .trust{margin-top:-56px}
+  .car-nav{display:none}
+  .car-head{margin-bottom:24px}
+  .car figure{width:84vw}.car .im{height:230px}
+  .zig{gap:52px}.zrow{gap:22px}
+  .cmp{aspect-ratio:4/3.4}
+  .mosaic{grid-auto-rows:160px;gap:10px}
+  .rrow{font-size:.95rem}
+  .eyebrow{font-size:.74rem;letter-spacing:.12em}
+  h2{font-size:1.7rem}
+  .top-phone{margin-left:auto;font-size:.98rem}
+  .top-phone .ic{width:36px;height:36px}
+}
