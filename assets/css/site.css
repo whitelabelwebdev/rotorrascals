@@ -450,3 +450,6 @@ section,footer{overflow-x:clip}
 .hero-copy{padding-top:150px;padding-bottom:140px}
 .hero h1,.h-hero{font-size:clamp(2.2rem,4.9vw,3.9rem)}
 @media (max-width:640px){.hero-copy{padding:110px 0 170px}}
+footer{padding-bottom:28px}
+.legal{margin-top:40px;padding-top:20px}
+@media (max-width:640px){footer{padding-bottom:96px}}
