@@ -56,3 +56,9 @@
     go(0);
   });
 })();
+(function(){
+  var top=document.querySelector('.top'),b=document.querySelector('.burger'); if(!b) return;
+  function set(o){top.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu');}
+  b.addEventListener('click',function(){set(!top.classList.contains('open'))});
+  Array.prototype.forEach.call(document.querySelectorAll('.nav a'),function(a){a.addEventListener('click',function(){set(false)})});
+})();
