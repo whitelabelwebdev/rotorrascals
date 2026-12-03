@@ -13,7 +13,6 @@ section{padding:104px 0;position:relative}
 .dark{background:var(--ink);color:#C9CED4}
 .dark h2,.dark h3{color:#fff}
 .eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.82rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--red-d);margin-bottom:16px}
-.eyebrow::before{content:"";width:28px;height:2px;background:var(--red)}
 .dark .eyebrow{color:#FF8A8F}
 .lead{font-size:1.15rem;max-width:620px}
 .head{max-width:760px;margin-bottom:56px}
